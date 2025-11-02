@@ -1,0 +1,274 @@
+[
+    {
+        "name": "Alpine Motor Company",
+        "location": "Yard 1, Dunsinane Industrial Estate, Kinnoull Rd, Dundee DD2 3XR, United Kingdom",
+        "website": "https://www.alpinemotorcompany.co.uk/",
+        "phone": "+44 7721 100109",
+        "rating": "4.9",
+        "reviews": "87"
+    },
+    {
+        "name": "Arnold Clark Dundee Click & Collect",
+        "location": "40 Balfield Rd, Dundee DD3 6AH, United Kingdom",
+        "website": "https://www.arnoldclark.com/find-a-dealer/ref/ABYCDUN?utm_source=gmb&utm_medium=organic&utm_campaign=website&utm_content=ABYCDUN",
+        "phone": "+44 1382 938994",
+        "rating": "4.9",
+        "reviews": "1,383"
+    },
+    {
+        "name": "Arnold Clark Dundee Vauxhall / Fiat / Abarth",
+        "location": "40 Balfield Rd, Dundee DD3 6AH, United Kingdom",
+        "website": "https://www.arnoldclark.com/find-a-dealer/ref/ARNDE?utm_source=gmb&utm_medium=organic&utm_campaign=website&utm_content=ARNDE",
+        "phone": "+44 1382 919720",
+        "rating": "4.3",
+        "reviews": "1,088"
+    },
+    {
+        "name": "Arnold Clark Dundee Kia",
+        "location": "King's Cross Rd, Dundee DD2 3PT, United Kingdom",
+        "website": "https://www.arnoldclark.com/find-a-dealer/ref/ARNYCK?utm_source=gmb&utm_medium=organic&utm_campaign=website&utm_content=ARNYCK",
+        "phone": "+44 1382 918273",
+        "rating": "5.0",
+        "reviews": "293"
+    },
+    {
+        "name": "Struans Used Car Autocentre (Dundee)",
+        "location": "2 Jack Martin Way, Forfar Rd, Dundee DD4 9FF, United Kingdom",
+        "website": "https://www.struans.com/usedcars",
+        "phone": "+44 1382 721500",
+        "rating": "4.6",
+        "reviews": "318"
+    },
+    {
+        "name": "Barnetts Volkswagen",
+        "location": "Riverside Dr, Dundee DD2 1UG, United Kingdom",
+        "website": "https://www.easternwestern.co.uk/volkswagen/",
+        "phone": "+44 1382 200222",
+        "rating": "4.2",
+        "reviews": "256"
+    },
+    {
+        "name": "Motor Mile Motors Tayside Ltd",
+        "location": "318 Clepington Rd, Dundee DD3 8EL, United Kingdom",
+        "website": "N/A",
+        "phone": "+44 131 618 6422",
+        "rating": "4.2",
+        "reviews": "166"
+    },
+    {
+        "name": "Northend Motor Company",
+        "location": "203 Clepington Rd, Dundee DD3 7TA, United Kingdom",
+        "website": "https://www.northendmotorcompany.com/",
+        "phone": "+44 7763 912765",
+        "rating": "4.5",
+        "reviews": "53"
+    },
+    {
+        "name": "Esplanade Car Services",
+        "location": "15 Panmure St, Broughty Ferry, Dundee DD5 2ER, United Kingdom",
+        "website": "https://www.esplanadecars.co.uk/",
+        "phone": "+44 1382 772573",
+        "rating": "4.8",
+        "reviews": "120"
+    },
+    {
+        "name": "Dundee Car Sales LTD",
+        "location": "Tayside, 318 Clepington Rd, Dundee DD3 8EL, United Kingdom",
+        "website": "https://www.dundeecars.co.uk/",
+        "phone": "+44 1382 792199",
+        "rating": "4.3",
+        "reviews": "45"
+    },
+    {
+        "name": "Reid Bros Motors",
+        "location": "253 Old Glamis Rd, Trottick, Dundee DD3 0NR, United Kingdom",
+        "website": "http://www.usedcarsdundee.co.uk/",
+        "phone": "+44 1382 826246",
+        "rating": "4.8",
+        "reviews": "75"
+    },
+    {
+        "name": "Northend Motor Company",
+        "location": "203 Clepington Rd, Dundee DD3 7TA, United Kingdom",
+        "website": "https://www.northendmotorcompany.com/",
+        "phone": "+44 7763 912765",
+        "rating": "4.4",
+        "reviews": "88"
+    },
+    {
+        "name": "West End Garage",
+        "location": "28 Queen St, Broughty Ferry, Dundee DD5 1AN, United Kingdom",
+        "website": "https://westendmotorgroup.co.uk/",
+        "phone": "+44 1382 477252",
+        "rating": "4.7",
+        "reviews": "178"
+    },
+    {
+        "name": "Arnold Clark Dundee Renault",
+        "location": "Kingsway E, Dundee DD4 7HG, United Kingdom",
+        "website": "https://www.arnoldclark.com/find-a-dealer/ref/arndc?utm_source=gmb&utm_medium=organic&utm_campaign=website&utm_content=arndc",
+        "phone": "+44 1382 919820",
+        "rating": "4.4",
+        "reviews": "792"
+    },
+    {
+        "name": "Arnold Clark Mercedes-Benz of Dundee",
+        "location": "King's Cross Rd, Dundee DD2 3PT, United Kingdom",
+        "website": "https://www.arnoldclark.com/find-a-dealer/ref/ARNYCM?utm_source=gmb&utm_medium=organic&utm_campaign=website&utm_content=ARNYCM",
+        "phone": "+44 1382 918251",
+        "rating": "4.5",
+        "reviews": "480"
+    },
+    {
+        "name": "Arnold Clark Dundee Hyundai",
+        "location": "Kingsway E, Dundee DD4 7HG, United Kingdom",
+        "website": "https://www.arnoldclark.com/find-a-dealer/ref/arndc?utm_source=gmb&utm_medium=organic&utm_campaign=website&utm_content=arndc",
+        "phone": "+44 1382 919838",
+        "rating": "4.8",
+        "reviews": "152"
+    },
+    {
+        "name": "Arnold Clark Dundee Kia",
+        "location": "King's Cross Rd, Dundee DD2 3PT, United Kingdom",
+        "website": "https://www.arnoldclark.com/find-a-dealer/ref/ARNYCK?utm_source=gmb&utm_medium=organic&utm_campaign=website&utm_content=ARNYCK",
+        "phone": "+44 1382 918273",
+        "rating": "5.0",
+        "reviews": "293"
+    },
+    {
+        "name": "Metro Motors Bros. Ltd",
+        "location": "12 Old Glamis Rd, Dundee DD3 8HP, United Kingdom",
+        "website": "http://www.metromotors.co.uk/",
+        "phone": "+44 1382 819764",
+        "rating": "4.6",
+        "reviews": "57"
+    },
+    {
+        "name": "John Clark MG Dundee",
+        "location": "Myrekirk Rd, Dundee DD2 4SU, United Kingdom",
+        "website": "https://www.john-clark.co.uk/mg/",
+        "phone": "+44 1382 933655",
+        "rating": "4.5",
+        "reviews": "48"
+    },
+    {
+        "name": "Dundee Ford Centre",
+        "location": "14 Baird Ave, Dundee DD2 3TN, United Kingdom",
+        "website": "https://yourfordcentre.co.uk/",
+        "phone": "+44 1382 237654",
+        "rating": "4.8",
+        "reviews": "51"
+    },
+    {
+        "name": "Barnetts Volkswagen",
+        "location": "Riverside Dr, Dundee DD2 1UG, United Kingdom",
+        "website": "https://www.easternwestern.co.uk/volkswagen/",
+        "phone": "+44 1382 200222",
+        "rating": "4.2",
+        "reviews": "256"
+    },
+    {
+        "name": "West End Suzuki",
+        "location": "West End Garage, 28 Queen St, Broughty Ferry, Dundee DD5 1AN, United Kingdom",
+        "website": "https://westendmotorgroup.co.uk/suzuki",
+        "phone": "+44 1382 477252",
+        "rating": "4.6",
+        "reviews": "103"
+    },
+    {
+        "name": "mts vehicle sales",
+        "location": "3-4 Dunsinane Ave, Dundee DD2 3QA, United Kingdom",
+        "website": "http://www.mts-vehiclesales.com/",
+        "phone": "+44 1382 833440",
+        "rating": "3.6",
+        "reviews": "41"
+    },
+    {
+        "name": "John Clark SEAT Dundee",
+        "location": "Dunsinane Industrial Estate, 11 Broomhill Rd, Dundee DD2 3WT, United Kingdom",
+        "website": "https://www.john-clark.co.uk/seat/",
+        "phone": "+44 1382 619500",
+        "rating": "4.4",
+        "reviews": "118"
+    },
+    {
+        "name": "Arnold Clark Dundee Dacia",
+        "location": "Kingsway E, Dundee DD4 7HG, United Kingdom",
+        "website": "https://www.arnoldclark.com/find-a-dealer/ref/arndc?utm_source=gmb&utm_medium=organic&utm_campaign=website&utm_content=arndc",
+        "phone": "+44 1382 919837",
+        "rating": "4.7",
+        "reviews": "143"
+    },
+    {
+        "name": "West End Suzuki",
+        "location": "West End Garage, 28 Queen St, Broughty Ferry, Dundee DD5 1AN, United Kingdom",
+        "website": "https://westendmotorgroup.co.uk/suzuki",
+        "phone": "+44 1382 477252",
+        "rating": "4.6",
+        "reviews": "103"
+    },
+    {
+        "name": "Dundee Audi",
+        "location": "King's Cross Rd, Dundee DD2 3PT, United Kingdom",
+        "website": "https://www.john-clark.co.uk/audi/",
+        "phone": "+44 1382 220000",
+        "rating": "4.2",
+        "reviews": "352"
+    },
+    {
+        "name": "MKS Car Sales",
+        "location": "1 Sinclair St, Dundee DD2 3DA, United Kingdom",
+        "website": "https://www.mkscar-sales.co.uk/",
+        "phone": "+44 7446 489174",
+        "rating": "4.9",
+        "reviews": "307"
+    },
+    {
+        "name": "Harlequin Motors",
+        "location": "22 Old Glamis Rd, Dundee DD3 8JA, United Kingdom",
+        "website": "https://www.harlequinmotors.com/",
+        "phone": "+44 7982 231390",
+        "rating": "4.5",
+        "reviews": "19"
+    },
+    {
+        "name": "IGORANDCARS LTD",
+        "location": "13 Gowrie St, Dundee DD2 1ES, United Kingdom",
+        "website": "http://www.igorandcars.co.uk/",
+        "phone": "+44 7762 179421",
+        "rating": "5.0",
+        "reviews": "5"
+    },
+    {
+        "name": "Barnetts Nissan Dundee",
+        "location": "Riverside Dr, Dundee DD2 1UG, United Kingdom",
+        "website": "https://www.easternwestern.co.uk/nissan/contact-us/barnetts-dundee/?utm_source=googlemybusiness&utm_medium=organic&utm_campaign=google%20my%20business&utm_content=barnetts-nissan-dundee",
+        "phone": "+44 1382 647810",
+        "rating": "4.7",
+        "reviews": "96"
+    },
+    {
+        "name": "MKS Car Sales @ Ancrum",
+        "location": "2A Charleston Dr, Dundee DD2 2EY, United Kingdom",
+        "website": "https://www.mkscar-sales.co.uk/",
+        "phone": "+44 1382 641590",
+        "rating": "5.0",
+        "reviews": "7"
+    },
+    {
+        "name": "ACRAutosLtd",
+        "location": "7A Ogilvie St, Dundee DD4 6SB, United Kingdom",
+        "website": "https://www.acrautosltd.com/",
+        "phone": "+44 7493 246092",
+        "rating": "4.3",
+        "reviews": "51"
+    },
+    {
+        "name": "Barnetts Toyota Dundee",
+        "location": "Dunsinane Ave, Dundee DD2 3QF, United Kingdom",
+        "website": "https://www.barnettstoyota.co.uk/",
+        "phone": "+44 1382 213970",
+        "rating": "4.6",
+        "reviews": "63"
+    }
+]
